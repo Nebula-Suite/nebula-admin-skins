@@ -25,7 +25,6 @@ Nebula admin 1.3 or later (`nebula/module-skin` ^1.3) on Magento Open Source or 
 ## Install all thirteen with Composer
 
 ```sh
-composer config repositories.nebula-admin-skins vcs https://github.com/Nebula-Suite/nebula-admin-skins
 composer require nebula/module-admin-skins
 php bin/magento setup:upgrade
 php bin/magento cache:clean config
